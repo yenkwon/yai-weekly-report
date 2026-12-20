@@ -1238,5 +1238,59 @@
       "워크샵 최종 회의록 정리"
     ],
     "themes": []
+  },
+  {
+    "week": "2026-W51",
+    "peakCommitted": 16.2,
+    "restDays": 0,
+    "sleepAvg": 6.68,
+    "sleepMin": 5.42,
+    "drivingHours": 8.2,
+    "buckets": {
+      "sleep": 46.7,
+      "work": 45.9,
+      "commute": 8.2,
+      "ministry": 13,
+      "worship": 4.4,
+      "career": 0,
+      "growth": 0,
+      "social": 0,
+      "family": 0,
+      "selfcare": 0,
+      "exercise": 0,
+      "life": 49.7
+    },
+    "flags": {
+      "satSleepover": true,
+      "sundaySleep7": true,
+      "exerciseZero": true,
+      "selfcareZero": true,
+      "restZero": true
+    },
+    "othersPct": 84,
+    "selfPct": 16,
+    "recoveryWeekly": null,
+    "recoveryBalance": null,
+    "sleepKnown": false,
+    "lateNightCount": 3,
+    "loadStdev": 3.1,
+    "avgScore": 1,
+    "lifeContextCount": 0,
+    "lifeContextDays": 0,
+    "lifeContextThemeCounts": {
+      "body": 0,
+      "location": 0,
+      "work": 0,
+      "relationship": 0,
+      "emotion": 0
+    },
+    "lifeContextPlanCorrections": 0,
+    "lifeContextBodySignals": 0,
+    "insightTopics": [
+      "late",
+      "생명의 삶 신청",
+      "목회 브리핑 / 업데이트"
+    ],
+    "themes": []
   }
 ]
